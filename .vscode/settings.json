@@ -1,0 +1,6 @@
+{
+    "chat.disableAIFeatures": true,
+    "files.associations": {
+        "*.css": "tailwindcss"
+    }
+}
